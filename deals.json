@@ -5,7 +5,12 @@
   "partnerId": "AF4838174",
   "kakaoOpenChatUrl": "",
   "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-  "categories": ["전체", "가전·IT", "주방·생활", "생필품"],
+  "categories": [
+    "전체",
+    "가전·IT",
+    "주방·생활",
+    "생필품"
+  ],
   "deals": [
     {
       "id": "6888281723",
@@ -16,7 +21,7 @@
       "salePrice": 6900,
       "discountRate": 70,
       "url": "https://link.coupang.com/a/jtLh90CSIu",
-      "hook": "70% · 2만 3천 원대가 6,900원"
+      "hook": "케이블 없이 꽂아 쓰는 도킹형"
     },
     {
       "id": "324788226",
@@ -27,7 +32,7 @@
       "salePrice": 23690,
       "discountRate": 52,
       "url": "https://link.coupang.com/a/jtLCQS9jKm",
-      "hook": "건조한 겨울방 4L 대용량"
+      "hook": "4L 대용량 초음파 가습기"
     },
     {
       "id": "9719151004",
@@ -38,7 +43,7 @@
       "salePrice": 5730,
       "discountRate": 42,
       "url": "https://link.coupang.com/a/jtLjULx5A4",
-      "hook": "케이블 일체형 · 5,730원"
+      "hook": "케이블 일체형 5000mAh"
     },
     {
       "id": "7235489530",
@@ -49,7 +54,7 @@
       "salePrice": 11520,
       "discountRate": 67,
       "url": "https://link.coupang.com/a/jtLwE4BOVw",
-      "hook": "2.1L 리필 4개 · 67%"
+      "hook": "2.1L 리필 4개 묶음"
     },
     {
       "id": "8367276124",
@@ -71,7 +76,7 @@
       "salePrice": 10310,
       "discountRate": 53,
       "url": "https://link.coupang.com/a/jtLxFLf6oS",
-      "hook": "10개 묶음 · 53%"
+      "hook": "18mm 리필 10개"
     },
     {
       "id": "9789613822",
@@ -82,7 +87,7 @@
       "salePrice": 29000,
       "discountRate": 52,
       "url": "https://link.coupang.com/a/jtLyTudHoq",
-      "hook": "6만 원대 → 29,000원"
+      "hook": "서랍식 수납 멀티박스"
     },
     {
       "id": "261192458",
@@ -104,7 +109,7 @@
       "salePrice": 8400,
       "discountRate": 55,
       "url": "https://link.coupang.com/a/jtLzTvGrv2",
-      "hook": "겨울 손 트는 계절 필수"
+      "hook": "겨울철 손·발 트는 계절"
     },
     {
       "id": "8582732187",
@@ -115,7 +120,7 @@
       "salePrice": 17850,
       "discountRate": 30,
       "url": "https://link.coupang.com/a/jtLAJTyn6q",
-      "hook": "켄트 6개입 세트"
+      "hook": "초극세모 6개입 세트"
     }
   ]
 }

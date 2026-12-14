@@ -309,7 +309,8 @@ button{font:inherit;cursor:pointer}
     const label = state.category === '전체' ? `전체 ${list.length}개` : `${state.category} ${list.length}개`;
     const maxRate = Math.max(...state.data.deals.map(d => d.discountRate));
     const minPrice = Math.min(...state.data.deals.map(d => d.salePrice));
-    $('#count').textContent = `${label} 특가 · 할인율 높은 순서로 보여드려요`;
+    const sortText = state.sort === 'discount' ? '할인율 높은 순' : '낮은 가격 순';
+    $('#count').textContent = `${label} 특가 · ${sortText}으로 보여드려요`;
     $('#heroChips').innerHTML = `
       <span class="chip hot">최대 ${maxRate}% 할인</span>
       <span class="chip">${total}개 특가</span>
