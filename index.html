@@ -71,7 +71,12 @@ button{font:inherit;cursor:pointer}
 .hero h1{
   margin:0;font-size:22px;line-height:1.34;letter-spacing:-.7px;font-weight:900;word-break:keep-all;
 }
-@media(max-width:400px){.hero h1{font-size:20px}}
+.stamp .upd{display:inline}
+@media(max-width:520px){
+  .brand-sub{display:none}
+  .stamp .upd{display:none}
+  .stamp{font-size:10.5px;padding:5px 8px}
+}
 .hero h1 em{font-style:normal;color:var(--red)}
 .hero p{margin:8px 0 0;font-size:13.5px;color:var(--ink-2);line-height:1.55}
 .hero-chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:13px}
@@ -203,7 +208,7 @@ button{font:inherit;cursor:pointer}
         <div class="brand-sub">생활·주방·가전·생필품만 골라 담았어요</div>
       </div>
     </div>
-    <div class="stamp"><span class="dot"></span><span id="stampText">불러오는 중…</span></div>
+    <div class="stamp"><span class="dot"></span><span id="stampText">불러오는 중…</span><span class="upd">&nbsp;업데이트</span></div>
   </div>
 </header>
 
@@ -264,7 +269,7 @@ button{font:inherit;cursor:pointer}
     const hh = d.getHours(), mi = d.getMinutes();
     const ampm = hh < 12 ? '오전' : '오후';
     const h12 = hh % 12 === 0 ? 12 : hh % 12;
-    return `${mm}/${dd} ${ampm} ${h12}:${pad(mi)} 업데이트`;
+    return `${mm}/${dd} ${ampm} ${h12}:${pad(mi)}`;
   }
 
   function money(n){ return won(n) + '원'; }
@@ -318,8 +323,8 @@ button{font:inherit;cursor:pointer}
     const label = state.category === '전체' ? `전체 ${list.length}개` : `${state.category} ${list.length}개`;
     const maxRate = Math.max(...state.data.deals.map(d => d.discountRate));
     const minPrice = Math.min(...state.data.deals.map(d => d.salePrice));
-    const sortText = state.sort === 'discount' ? '할인율 높은 순' : '낮은 가격 순';
-    $('#count').textContent = `${label} 특가 · ${sortText}으로 보여드려요`;
+    const sortText = state.sort === 'discount' ? '할인율 순' : '가격 순';
+    $('#count').textContent = `${label} · ${sortText}`;
     $('#heroChips').innerHTML = `
       <span class="chip hot">최대 ${maxRate}% 할인</span>
       <span class="chip">${total}개 특가</span>
