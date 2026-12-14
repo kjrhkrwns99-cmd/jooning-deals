@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ff3d2e">
+<title>주닝픽 오늘의 핫딜 | 쿠팡 골드박스·특가 모아보기</title>
+<meta name="description" content="쿠팡 골드박스와 핫딜 중 오늘 제일 싼 생활·주방·가전·생필품만 골라 담았습니다. 매일 아침 업데이트.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="주닝픽 오늘의 핫딜">
+<meta property="og:description" content="쿠팡 골드박스·핫딜 중 오늘 제일 싼 것만. 매일 아침 업데이트.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23ff3d2e'/%3E%3Ctext x='50' y='70' font-size='58' font-weight='800' font-family='sans-serif' fill='white' text-anchor='middle'%3E%EC%A3%BC%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --red:#ff3d2e;
+  --orange:#ff7a1a;
+  --ink:#17181c;
+  --ink-2:#4a4d55;
+  --ink-3:#8b8f98;
+  --line:#ececf0;
+  --bg:#ffffff;
+  --bg-2:#f7f8fa;
+  --radius:16px;
+  --shadow:0 2px 10px rgba(23,24,28,.06);
+  --shadow-hover:0 8px 24px rgba(23,24,28,.12);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);
+  -webkit-font-smoothing:antialiased;
+  padding-bottom:calc(76px + env(safe-area-inset-bottom));
+}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+
+/* ---------- header ---------- */
+.topbar{
+  position:sticky;top:0;z-index:20;
+  background:rgba(255,255,255,.92);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-in{
+  max-width:1080px;margin:0 auto;padding:12px 16px;
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+}
+.brand{display:flex;align-items:center;gap:9px;min-width:0}
+.logo{
+  width:34px;height:34px;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,var(--red),var(--orange));
+  color:#fff;font-weight:900;font-size:17px;
+  display:grid;place-items:center;letter-spacing:-1px;
+  box-shadow:0 4px 10px rgba(255,61,46,.28);
+}
+.brand-name{font-size:17px;font-weight:800;letter-spacing:-.4px;line-height:1.1}
+.brand-sub{font-size:11px;color:var(--ink-3);font-weight:600;margin-top:2px}
+.stamp{
+  flex:none;display:flex;align-items:center;gap:6px;
+  background:var(--bg-2);border:1px solid var(--line);
+  padding:7px 10px;border-radius:999px;font-size:11.5px;font-weight:700;color:var(--ink-2);
+}
+.dot{width:6px;height:6px;border-radius:50%;background:#16c264;box-shadow:0 0 0 0 rgba(22,194,100,.5);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(22,194,100,.45)}70%{box-shadow:0 0 0 7px rgba(22,194,100,0)}100%{box-shadow:0 0 0 0 rgba(22,194,100,0)}}
+
+/* ---------- hero ---------- */
+.hero{max-width:1080px;margin:0 auto;padding:18px 16px 4px}
+.hero h1{
+  margin:0;font-size:23px;line-height:1.32;letter-spacing:-.7px;font-weight:900;
+}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero p{margin:8px 0 0;font-size:13.5px;color:var(--ink-2);line-height:1.55}
+.hero-chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:13px}
+.chip{
+  font-size:12px;font-weight:700;padding:6px 11px;border-radius:999px;
+  background:var(--bg-2);color:var(--ink-2);border:1px solid var(--line);
+}
+.chip.hot{background:#fff2f0;color:#e02b1d;border-color:#ffd9d4}
+
+/* ---------- kakao banner ---------- */
+.kakao{
+  max-width:1080px;margin:16px auto 0;padding:0 16px;
+}
+.kakao a{
+  display:flex;align-items:center;gap:12px;
+  background:#fee500;border-radius:var(--radius);padding:14px 16px;
+  box-shadow:0 4px 14px rgba(254,229,0,.45);
+}
+.kakao-ico{font-size:20px;line-height:1}
+.kakao-txt{font-size:13.5px;font-weight:800;color:#3c1e1e;letter-spacing:-.3px}
+.kakao-arrow{margin-left:auto;font-weight:900;color:#3c1e1e}
+
+/* ---------- filter bar ---------- */
+.filters{
+  position:sticky;top:59px;z-index:15;background:rgba(255,255,255,.95);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.filters-in{max-width:1080px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:10px}
+.tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1}
+.tabs::-webkit-scrollbar{display:none}
+.tab{
+  flex:none;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:8px 13px;border-radius:999px;font-size:13px;font-weight:700;
+  transition:.15s;
+}
+.tab[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.tab .n{font-size:11px;opacity:.6;margin-left:3px}
+.sort{display:flex;flex:none;background:var(--bg-2);border-radius:999px;padding:3px}
+.sort button{
+  border:0;background:transparent;color:var(--ink-3);font-size:12px;font-weight:800;
+  padding:6px 10px;border-radius:999px;transition:.15s;white-space:nowrap;
+}
+.sort button[aria-pressed="true"]{background:#fff;color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.08)}
+
+/* ---------- grid ---------- */
+.wrap{max-width:1080px;margin:0 auto;padding:16px 16px 8px}
+.count{font-size:12.5px;color:var(--ink-3);font-weight:600;margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(min-width:620px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}}
+@media(min-width:960px){.grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}}
+
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .16s ease,box-shadow .16s ease;
+  position:relative;
+}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover)}
+.thumb{position:relative;display:block;aspect-ratio:1/1;background:var(--bg-2);overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+.card:hover .thumb img{transform:scale(1.04)}
+.thumb .ph{
+  position:absolute;inset:0;display:grid;place-items:center;color:#c4c7ce;font-size:26px;
+}
+.badge{
+  position:absolute;top:8px;left:8px;z-index:2;
+  background:linear-gradient(135deg,var(--red),var(--orange));
+  color:#fff;font-size:12px;font-weight:900;letter-spacing:-.3px;
+  padding:4px 8px;border-radius:8px;
+  box-shadow:0 3px 8px rgba(255,61,46,.32);
+}
+.rank{
+  position:absolute;top:8px;right:8px;z-index:2;
+  background:rgba(23,24,28,.72);color:#fff;backdrop-filter:blur(4px);
+  font-size:10.5px;font-weight:800;padding:3px 7px;border-radius:7px;
+}
+.body{padding:10px 11px 11px;display:flex;flex-direction:column;gap:7px;flex:1}
+.cat{font-size:10.5px;font-weight:800;color:var(--ink-3);letter-spacing:-.2px}
+.title{
+  font-size:12.8px;line-height:1.42;font-weight:700;color:var(--ink);letter-spacing:-.3px;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+  min-height:calc(1.42em * 2);
+}
+.prices{display:flex;align-items:baseline;gap:5px;flex-wrap:wrap;margin-top:auto}
+.rate{font-size:14px;font-weight:900;color:var(--red)}
+.sale{font-size:17px;font-weight:900;letter-spacing:-.6px}
+.sale span{font-size:12px;font-weight:800;margin-left:1px}
+.origin{font-size:11.5px;color:var(--ink-3);text-decoration:line-through;font-weight:600}
+.hook{font-size:11px;color:#b4671b;font-weight:700;background:#fff7ec;border-radius:6px;padding:4px 6px;display:inline-block}
+.cta{
+  display:block;text-align:center;margin-top:2px;
+  background:linear-gradient(135deg,var(--red),var(--orange));
+  color:#fff;font-size:12.5px;font-weight:900;letter-spacing:-.3px;
+  padding:10px 8px;border-radius:10px;
+  box-shadow:0 3px 9px rgba(255,61,46,.22);
+  transition:.15s;
+}
+.cta:hover{filter:brightness(1.05)}
+.cta:active{transform:scale(.985)}
+
+/* ---------- states ---------- */
+.skeleton{background:linear-gradient(90deg,#f3f4f6 25%,#e9ebef 37%,#f3f4f6 63%);background-size:400% 100%;animation:sk 1.3s infinite}
+@keyframes sk{0%{background-position:100% 50%}100%{background-position:0 50%}}
+.empty{padding:48px 16px;text-align:center;color:var(--ink-3);font-size:13.5px}
+
+/* ---------- footer ---------- */
+.site-foot{max-width:1080px;margin:24px auto 0;padding:18px 16px 26px;color:var(--ink-3);font-size:11.5px;line-height:1.7;text-align:center}
+.site-foot a{text-decoration:underline}
+.disclosure{
+  position:fixed;left:0;right:0;bottom:0;z-index:30;
+  background:rgba(255,255,255,.97);backdrop-filter:blur(8px);
+  border-top:1px solid var(--line);
+  padding:9px 16px calc(9px + env(safe-area-inset-bottom));
+  font-size:10.8px;line-height:1.45;color:var(--ink-3);text-align:center;font-weight:600;
+}
+.disclosure b{color:var(--ink-2)}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <div class="brand">
+      <div class="logo">주</div>
+      <div>
+        <div class="brand-name" id="brandName">주닝픽 오늘의 핫딜</div>
+        <div class="brand-sub">생활·주방·가전·생필품만 골라 담았어요</div>
+      </div>
+    </div>
+    <div class="stamp"><span class="dot"></span><span id="stampText">불러오는 중…</span></div>
+  </div>
+</header>
+
+<section class="hero">
+  <h1 id="heroTitle">오늘 놓치면 아까운 <em>특가</em>만 모았어요</h1>
+  <p id="heroSub">쿠팡 골드박스와 할인율 높은 핫딜을 직접 확인하고, 오늘 살 만한 것만 담았습니다.</p>
+  <div class="hero-chips" id="heroChips"></div>
+</section>
+
+<div class="kakao" id="kakaoWrap" hidden>
+  <a id="kakaoLink" href="#" target="_blank" rel="noopener">
+    <span class="kakao-ico">💬</span>
+    <span class="kakao-txt">카톡 오픈채팅방에서 실시간 특가 받기</span>
+    <span class="kakao-arrow">→</span>
+  </a>
+</div>
+
+<nav class="filters" aria-label="필터">
+  <div class="filters-in">
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="sort" role="group" aria-label="정렬">
+      <button type="button" data-sort="discount" aria-pressed="true">할인율순</button>
+      <button type="button" data-sort="price" aria-pressed="false">가격순</button>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap">
+  <p class="count" id="count">&nbsp;</p>
+  <div class="grid" id="grid" aria-live="polite"></div>
+  <div class="empty" id="empty" hidden>표시할 특가가 없어요. 곧 채워 놓을게요.</div>
+</main>
+
+<footer class="site-foot">
+  <div id="footNote"></div>
+  <div style="margin-top:8px">가격·재고·할인율은 쿠팡 사정에 따라 실시간으로 바뀔 수 있어요. 결제 전 쿠팡에서 최종 금액을 꼭 확인해 주세요.</div>
+</footer>
+
+<div class="disclosure" id="disclosure"></div>
+
+<script>
+(function(){
+  const FALLBACK_IMG = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300"><rect width="300" height="300" fill="#f4f5f7"/><text x="150" y="158" font-size="64" text-anchor="middle" fill="#d3d6dc">🛍️</text></svg>'
+  );
+
+  const state = { data:null, category:'전체', sort:'discount' };
+  const $ = (s) => document.querySelector(s);
+  const won = (n) => Number(n).toLocaleString('ko-KR');
+  const pad = (n) => String(n).padStart(2,'0');
+
+  function stampLabel(iso){
+    const d = new Date(iso);
+    if (isNaN(d)) return '업데이트 완료';
+    const mm = d.getMonth()+1, dd = d.getDate();
+    const hh = d.getHours(), mi = d.getMinutes();
+    const ampm = hh < 12 ? '오전' : '오후';
+    const h12 = hh % 12 === 0 ? 12 : hh % 12;
+    return `${mm}/${dd} ${ampm} ${h12}:${pad(mi)} 업데이트`;
+  }
+
+  function money(n){ return won(n) + '원'; }
+
+  function cardHtml(d, idx){
+    const safeTitle = escapeHtml(d.title);
+    const img = d.image || FALLBACK_IMG;
+    return `
+    <article class="card">
+      <a class="thumb" href="${d.url}" target="_blank" rel="noopener noreferrer sponsored" aria-label="${safeTitle}">
+        <span class="badge">${d.discountRate}%</span>
+        <span class="rank">${idx+1}위</span>
+        <img src="${img}" alt="${safeTitle}" loading="lazy" decoding="async"
+             onerror="this.onerror=null;this.src='${FALLBACK_IMG}'">
+      </a>
+      <div class="body">
+        <div class="cat">${escapeHtml(d.category)}</div>
+        <h2 class="title"><a href="${d.url}" target="_blank" rel="noopener noreferrer sponsored">${safeTitle}</a></h2>
+        ${d.hook ? `<div><span class="hook">${escapeHtml(d.hook)}</span></div>` : ''}
+        <div class="prices">
+          <span class="rate">${d.discountRate}%</span>
+          <span class="sale">${won(d.salePrice)}<span>원</span></span>
+          <span class="origin">${money(d.originPrice)}</span>
+        </div>
+        <a class="cta" href="${d.url}" target="_blank" rel="noopener noreferrer sponsored">쿠팡 특가 확인하기 →</a>
+      </div>
+    </article>`;
+  }
+
+  function escapeHtml(s){
+    return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  }
+
+  function currentList(){
+    let list = state.data.deals.slice();
+    if (state.category !== '전체') list = list.filter(d => d.category === state.category);
+    if (state.sort === 'discount') list.sort((a,b) => b.discountRate - a.discountRate || a.salePrice - b.salePrice);
+    else list.sort((a,b) => a.salePrice - b.salePrice || b.discountRate - a.discountRate);
+    return list;
+  }
+
+  function render(){
+    const list = currentList();
+    const grid = $('#grid');
+    grid.innerHTML = list.map(cardHtml).join('');
+    $('#empty').hidden = list.length > 0;
+
+    const total = state.data.deals.length;
+    const label = state.category === '전체' ? `전체 ${list.length}개` : `${state.category} ${list.length}개`;
+    const maxRate = Math.max(...state.data.deals.map(d => d.discountRate));
+    const minPrice = Math.min(...state.data.deals.map(d => d.salePrice));
+    $('#count').textContent = `${label} 특가 · 할인율 높은 순서로 보여드려요`;
+    $('#heroChips').innerHTML = `
+      <span class="chip hot">최대 ${maxRate}% 할인</span>
+      <span class="chip">${total}개 특가</span>
+      <span class="chip">${won(minPrice)}원부터</span>
+      <span class="chip">매일 업데이트</span>`;
+  }
+
+  function buildTabs(){
+    const cats = state.data.categories && state.data.categories.length
+      ? state.data.categories
+      : ['전체', ...new Set(state.data.deals.map(d => d.category))];
+    const counts = {};
+    state.data.deals.forEach(d => { counts[d.category] = (counts[d.category]||0)+1; });
+    $('#tabs').innerHTML = cats.map(c => {
+      const n = c === '전체' ? state.data.deals.length : (counts[c]||0);
+      return `<button type="button" class="tab" role="tab" data-cat="${escapeHtml(c)}"
+        aria-selected="${c===state.category}">${escapeHtml(c)}<span class="n">${n}</span></button>`;
+    }).join('');
+  }
+
+  function bind(){
+    $('#tabs').addEventListener('click', (e) => {
+      const btn = e.target.closest('.tab');
+      if (!btn) return;
+      state.category = btn.dataset.cat;
+      [...document.querySelectorAll('.tab')].forEach(t => t.setAttribute('aria-selected', String(t === btn)));
+      render();
+    });
+    document.querySelectorAll('.sort button').forEach(b => {
+      b.addEventListener('click', () => {
+        state.sort = b.dataset.sort;
+        document.querySelectorAll('.sort button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+        render();
+      });
+    });
+  }
+
+  function paintMeta(){
+    const d = state.data;
+    if (d.brand) { document.title = `${d.brand} | 쿠팡 골드박스·특가`; $('#brandName').textContent = d.brand; }
+    $('#stampText').textContent = stampLabel(d.updatedAt);
+    $('#heroSub').textContent = d.tagline || $('#heroSub').textContent;
+    const notice = d.notice || '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.';
+    $('#disclosure').textContent = notice;
+    $('#footNote').textContent = notice;
+
+    const kakao = (d.kakaoOpenChatUrl || '').trim();
+    if (kakao) {
+      $('#kakaoWrap').hidden = false;
+      $('#kakaoLink').href = kakao;
+    } else {
+      $('#kakaoWrap').hidden = true;
+    }
+  }
+
+  function skeletons(){
+    $('#grid').innerHTML = Array.from({length:6}).map(() => `
+      <article class="card">
+        <div class="thumb skeleton"></div>
+        <div class="body">
+          <div class="skeleton" style="height:10px;width:40%;border-radius:4px"></div>
+          <div class="skeleton" style="height:12px;width:100%;border-radius:4px"></div>
+          <div class="skeleton" style="height:12px;width:70%;border-radius:4px"></div>
+          <div class="skeleton" style="height:30px;border-radius:10px;margin-top:6px"></div>
+        </div>
+      </article>`).join('');
+  }
+
+  async function init(){
+    skeletons();
+    $('#disclosure').textContent = '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.';
+    try {
+      const res = await fetch('deals.json?v=' + Date.now(), {cache:'no-store'});
+      if (!res.ok) throw new Error('deals.json ' + res.status);
+      state.data = await res.json();
+      if (!state.data.deals || !state.data.deals.length) throw new Error('empty');
+      paintMeta();
+      buildTabs();
+      bind();
+      render();
+    } catch (err) {
+      $('#grid').innerHTML = '';
+      $('#count').textContent = '';
+      $('#empty').hidden = false;
+      $('#empty').textContent = '특가 목록을 불러오지 못했어요. 잠시 뒤 새로고침해 주세요.';
+      console.error(err);
+    }
+  }
+
+  init();
+})();
+</script>
+</body>
+</html>
